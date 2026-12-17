@@ -1,0 +1,9 @@
+name: ultimate_xo_server
+description: Authoritative WebSocket server for Ultimate X-O.
+version: 1.0.0
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  test: ^1.25.0
