@@ -1,5 +1,6 @@
 # Ultimate X·O
 
+[![CI](https://github.com/EmilianBalasa/ultimate-xo/actions/workflows/ci.yml/badge.svg)](https://github.com/EmilianBalasa/ultimate-xo/actions/workflows/ci.yml)
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-WebSocket%20Server-0175C2?logo=dart&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
